@@ -82,8 +82,8 @@ main { display: grid; gap: 1.25rem; padding-top: 1.25rem; }
 .pg h2 { margin: 0 0 .6rem; font-size: 1.05rem; color: var(--accent); font-variant-numeric: tabular-nums; border-bottom: 1px solid var(--rule); padding-bottom: .4rem; }
 .pg h2 .lbl { font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-right: .2rem; }
 .txt { white-space: pre-wrap; overflow-wrap: anywhere; }
-.lb { display: none; }
-body.plb .lb { display: inline; }
+br.lb { display: none; }
+body.plb br.lb { display: inline; }
 .note { color: var(--note); font-style: italic; font-size: .95em; }
 .quiet .txt { color: var(--muted); }
 .pair { display: grid; gap: 1.25rem; grid-template-columns: minmax(0, 1fr); }
@@ -105,8 +105,8 @@ body.link .w:hover, .w.on { background: var(--mark); color: var(--mark-ink); }
 .loupe { position: fixed; z-index: 6; pointer-events: none; border: 2px solid var(--mark); border-radius: 6px; background-color: #fff;
   background-repeat: no-repeat; box-shadow: 0 6px 22px rgba(0,0,0,.28); }
 .loupe[hidden] { display: none; }
-.lb { position: fixed; inset: 0; z-index: 10; background: rgba(10,14,12,.92); overflow: auto; padding: calc(env(safe-area-inset-top, 0px) + 3.5rem) 16px 2rem; }
-.lb img { display: block; margin: 0 auto; width: min(100%, 72rem); height: auto; background: #fff; }
+div.lb { position: fixed; inset: 0; z-index: 10; background: rgba(10,14,12,.92); overflow: auto; padding: calc(env(safe-area-inset-top, 0px) + 3.5rem) 16px 2rem; }
+div.lb img { display: block; margin: 0 auto; width: min(100%, 72rem); height: auto; background: #fff; }
 .lb-bar { position: fixed; top: env(safe-area-inset-top, 0px); left: 0; right: 0; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .6rem 16px; color: #e6ece9; font-size: .95rem; background: rgba(10,14,12,.95); }
 .lb-bar button { font: inherit; font-weight: 700; padding: .3rem .8rem; border-radius: 4px; border: 1px solid #7cc4ad; background: #7cc4ad; color: #141a18; cursor: pointer; }
 @media (max-width: 30rem) { body { font-size: 1.05rem; } .pg { padding: .9rem 1rem 1.1rem; } }
